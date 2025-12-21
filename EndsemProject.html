@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>
+                ABES
+            </title>
+            <style>
+                .entire{
+                    display: flex;
+                    position: relative;
+                    align-items: center;
+                    justify-content: center;
+                }
+
+                .header {
+                    display: flex;
+                    background-color: #50d0c5;
+                    height: 40vh;
+                    align-items: center;
+                    justify-content: center;
+                    width: 100%;
+                }
+
+                .container{
+                    position: absolute;
+                    top: 75%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                }
+
+                .card {
+                    background-color: white;
+                    box-shadow: 3px 3px 2px 2px rgba(0, 0, 0, .2);
+                    border-radius: 10px;
+                    color: #757575;
+                    font-family: IBM Plex Sans, sans-serif;
+                    font-size: 15px;
+                    font-weight: bold;
+                    width: 400px ;
+                    padding: 20px;
+                }
+
+                label{
+                    display: block;
+                    margin-top: 10px;
+                    margin-bottom: 5px;
+                }
+
+                input[type="text"], input[type="password"] {
+                    font-size: 15px;
+                    color: #757575;
+                    width:100%;
+                    border: none;
+                    padding: 5px 5px 5px 0px;
+                    border-bottom: 1px solid #757575;
+                }
+
+                input[type="submit"] {
+                    background-color: #50d0c5;
+                    color: white;
+                    font-size: 15px;
+                    width: 100%;
+                    text-align: center;
+                    margin: 10px 5px 5px 0px;
+                    border: none;
+                    padding: 15px;
+                }
+
+                .notes{
+                    margin: 330px auto 40px 40px;
+                }
+
+                ul {
+                    color: #757575;
+                    font-size: 20px;
+                    font-family: IBM Plex Sans, sans-serif;
+                }
+
+
+            </style>
+        </head>
+        <body>
+            <div class = "entire">
+                <div class = "header">
+                    <img src = "ABESlogo.png">
+                </div>
+
+                <div class = "container">
+                    <div class = "card">
+                        <p style = "text-align: center; font-weight: bold; font-size: 20px;"> Enter Your Details</p>
+                        <form>
+                            <label for="quizcode"> Enter Quiz Code </label>
+                            <input type = "text" name = "quizcode" placeholder = "Quiz Code" required>
+
+                            <br><br>
+
+                            <label for="admno"> Enter Admission Number </label>
+                            <input type = "text" name = "admno" placeholder = "Admission Number" required>
+
+                            <br><br>
+
+                            <label for="pin"> Enter 4 Digit Pin: </label>
+                            <input type = "password" name = "pin" placeholder = "4-Digit Pin" required>
+
+                            <input type = "submit" value = "Continue">
+                        </form>
+                        <p style = "text-align:center; font-weight: lighter;"> Ver: 12.11.25 </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class = "notes">
+                <p style = "color: #757575; font-size: 20px; font-weight: bold;"> Notes: </p>
+                <ul>
+                    <li> 
+                        <span style = "color: #50d0c5; font-weight: bold;"> How do I get the quiz code? </span> 
+                        <br>
+                        Your faculty will communicate the quiz code to you when a quiz is about to start.
+                    </li>
+
+                    <li> 
+                        <span style = "color: #50d0c5; font-weight: bold;"> How do I set my own 4 digit pin? </span> 
+                        <br>
+                        You can set your pin on the mobile app. The option to do so is in the bottom tab bar. If you change the pin then please make sure you enter the new pin on this screen.
+                    </li>
+
+                    <li> Zero and english alphabet O look similar. Just be mindful of that. </li>
+
+                    <li> The code will work only if the quiz is scheduled now.</li>
+
+                    <li> If the quiz has already been completed in the past or if it is still some time away then you'll not be able to access quiz even if the code is valid. </li>
+                </ul>
+            </div>
+        </body>
+    </html>
